@@ -149,7 +149,7 @@ def nice_axis(max_value):
 
 # ----------------------------------------------------- contribution graph --
 def contribution_graph(points):
-    bg, fg, area, dot = "#FFD1E8", "#A44E9F", "#F4B8DD", "#333333"
+   bg, fg, area, dot = "#DBEAFE", "#1D4ED8", "#93C5FD", "#1E293B"
     W, H = 900, 320
     L, R, T, B = 64, 32, 76, 62
     pw, ph = W - L - R, H - T - B
