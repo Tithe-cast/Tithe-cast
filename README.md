@@ -1,10 +1,10 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Syeda%20Sima&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Blockchain%20Researcher&descSize=18&descAlignY=58" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:3b82f6,100:8b5cf6&height=220&section=header&text=Syeda%20Sima&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Blockchain%20Researcher&descSize=18&descAlignY=58" alt="header" width="100%"/>
 
 <a href="https://github.com/Tithe-cast">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Building+clean%2C+responsive+web+apps+%E2%9C%A8;Exploring+blockchain+for+finance+%E2%9B%93%EF%B8%8F;Turning+ideas+into+shipped+products+%F0%9F%9A%80;Based+in+Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=640&lines=Building+clean%2C+responsive+web+apps+%E2%9C%A8;Exploring+blockchain+for+finance+%E2%9B%93%EF%B8%8F;Turning+ideas+into+shipped+products+%F0%9F%9A%80;Based+in+Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="typing animation"/>
 </a>
 
 <br/>
@@ -36,13 +36,10 @@
 const syedaSima = {
   location: "Dhaka, Bangladesh 🇧🇩",
   role:     ["Full-Stack Developer", "Blockchain & Web3 Researcher"],
-  interests: ["AI-powered developer tools", "Blockchain & Web3"],
-  building:  "DevPilot AI — an AI workspace for code review & docs",
   capstone: "BlockExDSE — blockchain for the Dhaka Stock Exchange",
   languages: ["Bengali", "English"],
   currentlyLearning: ["JavaScript problem-solving", "System design"],
   openTo:   ["Internships", "Collaborations", "Good coffee ☕"],
-
 };
 ```
 
@@ -101,7 +98,7 @@ const syedaSima = {
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tithe-cast&theme=tokyo-night&hide_border=true&bg_color=0f0f1a&area=true" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tithe-cast&custom_title=Syeda%20Sima%27s%20Contribution%20Graph&bg_color=FFD1E8&color=A44E9F&line=A44E9F&point=333333&area=true&area_color=F4B8DD&hide_border=true&radius=8" alt="Syeda Sima's Contribution Graph" width="95%"/>
 
 </div>
 
@@ -122,4 +119,4 @@ const syedaSima = {
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:3b82f6,100:8b5cf6&height=120&section=footer" width="100%"/>
