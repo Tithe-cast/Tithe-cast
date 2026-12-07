@@ -84,65 +84,6 @@ const syedaSima = {
 
 <br/>
 
-<!-- ============ PROJECTS ============ -->
-<h2 align="center">✦ Featured Projects ✦</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 DevPilot AI
-*AI-powered software engineering workspace*
-
-- 🔍 AI code reviews & bug fixes
-- 📝 README generation & project recommendations
-- 💬 Context-aware AI chat
-- 📊 Analytics dashboard with glassmorphism UI
-- 🔐 JWT + Google OAuth
-
-`Next.js` `Express` `MongoDB` `Vercel` `Render`
-
-[🌐 Live Demo](https://YOUR-DEVPILOT-LINK) · [📦 Repo](https://github.com/Tithe-cast/YOUR-DEVPILOT-REPO)
-
-</td>
-<td width="50%" valign="top">
-
-### 💼 HireForge
-*Developer job portal built for transparency*
-
-- 💰 Salary shown on every listing
-- 🔎 Search & tech-stack filters
-- 🔐 JWT, httpOnly cookies & bcrypt
-- ⚡ Server-side rendering
-- ✅ Zod validation & responsive dashboards
-
-`Next.js` `TypeScript` `MongoDB` `Tailwind`
-
-[🌐 Live Demo](https://YOUR-HIREFORGE-LINK) · [📦 Repo](https://github.com/Tithe-cast/YOUR-HIREFORGE-REPO)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### ⛓️ BlockExDSE — Capstone Research
-*A two-tier blockchain architecture for the Dhaka Stock Exchange*
-
-- 🧩 **PBFT-lite** consensus at the edge, **DPoS** batch sequencing on-chain
-- 📜 Solidity smart contracts tested on a Hardhat local EVM
-- 🔗 SHA-256 anchoring with off-chain storage and on-chain digests
-- 🗂️ 13-entity ERD: trader accounts, order routing, settlement, DPoS delegates
-
-`Solidity` `Hardhat` `PBFT` `DPoS` `Merkle Trees` `IPFS`
-
-[📦 Repo](https://github.com/Tithe-cast/YOUR-BLOCKEXDSE-REPO)
-
-</td>
-</tr>
-</table>
-
-<br/>
-
 <!-- ============ STATS ============ -->
 <h2 align="center">✦ GitHub Stats ✦</h2>
 
