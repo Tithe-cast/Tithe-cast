@@ -98,7 +98,7 @@ const syedaSima = {
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tithe-cast&custom_title=Syeda%20Sima%27s%20Contribution%20Graph&bg_color=FFD1E8&color=A44E9F&line=A44E9F&point=333333&area=true&area_color=F4B8DD&hide_border=true&radius=8" alt="Syeda Sima's Contribution Graph" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tithe-cast&custom_title=Syeda%20Sima%20Contribution%20Graph&bg_color=FFD1E8&color=A44E9F&line=A44E9F&point=333333&area=true&area_color=F4B8DD&hide_border=true&radius=8" alt="Syeda Sima's Contribution Graph" width="95%"/>
 
 </div>
 
