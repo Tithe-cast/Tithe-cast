@@ -36,10 +36,13 @@
 const syedaSima = {
   location: "Dhaka, Bangladesh 🇧🇩",
   role:     ["Full-Stack Developer", "Blockchain & Web3 Researcher"],
+  interests: ["AI-powered developer tools", "Blockchain & Web3"],
+  building:  "DevPilot AI — an AI workspace for code review & docs",
   capstone: "BlockExDSE — blockchain for the Dhaka Stock Exchange",
   languages: ["Bengali", "English"],
   currentlyLearning: ["JavaScript problem-solving", "System design"],
   openTo:   ["Internships", "Collaborations", "Good coffee ☕"],
+
 };
 ```
 
