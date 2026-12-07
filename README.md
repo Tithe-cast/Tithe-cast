@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Syeda&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Blockchain%20Researcher&descSize=18&descAlignY=58" alt="header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Syeda%20Sima&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Blockchain%20Researcher&descSize=18&descAlignY=58" alt="header" width="100%"/>
 
 <a href="https://github.com/Tithe-cast">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Building+clean%2C+responsive+web+apps+%E2%9C%A8;Exploring+blockchain+for+finance+%E2%9B%93%EF%B8%8F;Turning+ideas+into+shipped+products+%F0%9F%9A%80;Based+in+Dhaka%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="typing animation"/>
@@ -16,9 +16,9 @@
 
 <br/><br/>
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-A78BFA?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-F472B6?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="https://YOUR-PORTFOLIO.vercel.app"><img src="https://img.shields.io/badge/Portfolio-60A5FA?style=flat-square&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/syeda-sima/"><img src="https://img.shields.io/badge/LinkedIn-A78BFA?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:syeda.sima.ss@gmail.com"><img src="https://img.shields.io/badge/Email-F472B6?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://portfolio-one-xi-0el6jdglqa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-60A5FA?style=flat-square&logo=vercel&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=Tithe-cast&label=Profile+views&color=a78bfa&style=flat-square"/>
 
 </div>
@@ -33,9 +33,9 @@
 <td>
 
 ```js
-const syeda = {
+const syedaSima = {
   location: "Dhaka, Bangladesh 🇧🇩",
-  role:     ["Full-Stack Developer", "Blockchain Researcher"],
+  role:     ["Full-Stack Developer", "Blockchain & Web3 Researcher"],
   capstone: "BlockExDSE — blockchain for the Dhaka Stock Exchange",
   languages: ["Bengali", "English"],
   currentlyLearning: ["JavaScript problem-solving", "System design"],
@@ -67,15 +67,18 @@ const syeda = {
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white"/>
 
-**Blockchain**<br/>
+**Blockchain & Web3**<br/>
 <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hardhat-FFF100?style=for-the-badge&logo=ethereum&logoColor=black"/>
+<img src="https://img.shields.io/badge/Web3-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white"/>
 
 **Tools & Deployment**<br/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
 
 </div>
 
@@ -170,8 +173,8 @@ const syeda = {
 
 <div align="center">
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/-Say%20hi%20on%20LinkedIn-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/-Send%20an%20email-F472B6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/syeda-sima/"><img src="https://img.shields.io/badge/-Say%20hi%20on%20LinkedIn-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:syeda.sima.ss@gmail.com"><img src="https://img.shields.io/badge/-Send%20an%20email-F472B6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
